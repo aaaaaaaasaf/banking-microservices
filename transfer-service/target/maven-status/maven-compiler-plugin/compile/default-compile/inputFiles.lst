@@ -1,9 +1,0 @@
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\dto\TransferResponse.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\dto\TransferRequest.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\TransferServiceApplication.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\entity\Account.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\repository\TransferRepository.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\controller\TransferController.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\entity\Transfer.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\service\TransferService.java
-C:\Azki\microservice\banking-full\transfer-service\src\main\java\com\bank\transfer\repository\AccountRepository.java

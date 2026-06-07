@@ -1,5 +1,0 @@
-com\bank\inquiry\InquiryServiceApplication.class
-com\bank\inquiry\controller\AccountController.class
-com\bank\inquiry\entity\Account.class
-com\bank\inquiry\service\InquiryService.class
-com\bank\inquiry\repository\AccountRepository.class
