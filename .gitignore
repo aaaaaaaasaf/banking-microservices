@@ -1,0 +1,10 @@
+target/
+*.log
+*.class
+.idea/
+.vscode/
+*.iml
+
+# Docker
+**/target/
+docker-compose.override.yml
